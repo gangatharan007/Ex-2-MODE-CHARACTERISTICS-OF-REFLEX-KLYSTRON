@@ -49,7 +49,17 @@ Observation: ( Include your own Table relevant to the Experiment) (Paste your Ta
 Tuning range of 1 ¾ mode is Po = 10(x/20) watts, where x is dB reading in VSWR meter.(Include sample calculations/Display/plot/typical graph)
 By taking the values of repeller voltage we can calculate the the mode number N1 = n + ¾ with V2 = N2 = (n +1) + ¾ with V1 = N1 & N2 are respective modes numbers.
 ETS (Electronic Tuning Sensitivity) = f2 - f1 / V2 – V1 MHz / V
-<img width="530" height="815" alt="Screenshot 2026-12-18 155128" src="https://github.com/user-attachments/assets/4fa6fe5c-7c67-4bfc-8810-868cf8191f37" />
+<img width="545" height="389" alt="image" src="https://github.com/user-attachments/assets/19c0df4e-c486-4d56-b323-457009c97db0" />
+
+## MODEL GRAPH 
+<img width="417" height="522" alt="image" src="https://github.com/user-attachments/assets/137bc786-3ca9-462d-8276-2af9530ca34a" />
+
+## GRAPH
+<img width="504" height="672" alt="image" src="https://github.com/user-attachments/assets/8110cb45-4a8d-4cdf-96c2-2c2140c49e74" />
+<img width="525" height="700" alt="image" src="https://github.com/user-attachments/assets/5c3d14cb-ed56-4461-8465-0805d6c9d356" />
+
+
+
 
 ## PRECAUTIONS:
 
